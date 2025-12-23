@@ -1,0 +1,11 @@
+This project python version is 3.11.9 for stable.
+
+To activate virtual environment
+D:\ML_Projects\Whatsapp_Chat_Analysis>
+whatsapp_env\Scripts\activate
+
+To run project
+(whatsapp_env) D:\ML_Projects\Whatsapp_Chat_Analysis>
+streamlit run app.py
+
+http://localhost:8502
