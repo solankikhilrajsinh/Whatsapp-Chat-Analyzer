@@ -43,5 +43,3 @@ The system works with WhatsApp chat files exported without media. Users can uplo
 The WhatsApp Chat Analysis System provides a comprehensive and visually rich platform for understanding chat behavior and communication patterns. By combining FastAPI processing with Streamlit-based visualizations, the project delivers real-time insights in an intuitive manner. It demonstrates strong skills in data analysis, visualization, and full-stack Python development, making it suitable for both personal use and scalable analytical applications.
 
 
-350 description repo
-A WhatsApp Chat Analysis System built using Python, FastAPI, and Streamlit. It analyzes exported WhatsApp chats to generate insights such as message counts, timelines, activity maps, word clouds, emoji analysis, and user statistics through interactive graphs and visualizations.
